@@ -2,10 +2,9 @@ package com.cgarcia.excercise.validation;
 
 import jakarta.validation.ConstraintValidator;
 import jakarta.validation.ConstraintValidatorContext;
+import java.util.regex.Pattern;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
-
-import java.util.regex.Pattern;
 
 @Component
 public class PasswordValidator implements ConstraintValidator<ValidPassword, String> {
